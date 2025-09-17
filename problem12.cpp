@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int n, num, digit, rev = 0;
+int main() {
+
+    cout << "Enter a three-digit integer: ";
+    cin >> num;
+
+    n = num;
+
+    do
+    {
+        digit = num % 10;
+        rev = (rev * 10) + digit;
+        num = num / 10;
+    } while (num != 0);
+
+    if (n == rev and n > 0)
+        cout << " The number is a palindrome.";
+    else
+        cout << " The number is not a palindrome.";
+
+    return 0;
+}
